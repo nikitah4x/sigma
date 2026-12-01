@@ -3586,3 +3586,14 @@ https://github.com/pr0xylife/Pikabot/blob/7f7723a74ca325ec54c6e61e076acce9a4b205
 https://www.welivesecurity.com/2019/04/09/oceanlotus-macos-malware-update/
 https://peterjson.medium.com/reproducing-the-proxyshell-pwn2own-exploit-49743a4ea9a1
 https://petrusviet.medium.com/dancing-on-the-architecture-of-vmware-workspace-one-access-eng-ad592ae1b6dd
+https://confluence.atlassian.com/bitbucketserver/global-permissions-776640369.html
+https://microsoft.github.io/Threat-Matrix-for-Kubernetes/techniques/Writable%20hostPath%20mount/
+https://cydefops.com/devtunnels-unleashed
+https://www.group-ib.com/resources/threat-research/red-curl-2.html
+https://pentestlab.blog/tag/svchost/
+https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2008-r2-and-2008/dd348773(v=ws.10)
+https://www.gradenegger.eu/en/details-of-the-event-with-id-53-of-the-source-microsoft-windows-certificationauthority/
+https://microsoft.github.io/Threat-Matrix-for-Kubernetes/techniques/Privileged%20container/
+https://github.com/projectHULK/AD_Recon/blob/dde2daba9b3393a9388cbebda87068972cc0bd3b/SecurityAssessment.ps1#L2699
+https://www.intrinsec.com/akira_ransomware/
+https://github.com/amlweems/xzbot?tab=readme-ov-file#backdoor-demo
